@@ -1,0 +1,2 @@
+# MiniTAB-Workspace
+MiniTAB Workspace
